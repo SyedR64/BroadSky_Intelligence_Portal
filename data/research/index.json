@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "files": [
   {
    "name": "ai_agents_portfolio",
@@ -430,19 +430,19 @@
    "name": "pp_sales_pa_a",
    "folder": "sales",
    "title": "pp_sales_pa_a - Property transfers (sales) for Lancaster, York, Dauphin, Cumberland Counties, PA (BSP Desk)",
-   "item_count": 24157,
-   "bytes": 5012227,
-   "generated": "2026-11-23",
-   "residential": 20864
+   "item_count": 24601,
+   "bytes": 5111233,
+   "generated": "2026-12-14",
+   "residential": 21242
   },
   {
    "name": "pp_sales_pa_b",
    "folder": "sales",
    "title": "pp_sales_pa_b - Property transfers (deeds/sales) for Punctual Pros / BSP portfolio service-area counties in PA: Berks, Lebanon, Franklin, Adams, Perry, Chester, Montgomery",
-   "item_count": 35567,
-   "bytes": 5908178,
-   "generated": "2026-11-23",
-   "residential": 30504
+   "item_count": 36372,
+   "bytes": 6026589,
+   "generated": "2026-12-14",
+   "residential": 31223
   },
   {
    "name": "ts_sales_gloucester_nj",
@@ -458,9 +458,9 @@
   "research_files": 43,
   "research_items": 5054,
   "sales_files": 10,
-  "sales_rows": 182351,
-  "bytes": 45346063,
+  "sales_rows": 183600,
+  "bytes": 45563480,
   "data_from": "2026-09-24",
-  "data_to": "2026-11-27"
+  "data_to": "2026-12-14"
  }
 }
