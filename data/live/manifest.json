@@ -3,10 +3,10 @@
   "nws_alerts": {
    "status": "ok",
    "file": "data/live/nws_alerts.json",
-   "fetched_at": "2026-12-14T00:48:54Z",
-   "rows": 14,
-   "bytes": 21022,
-   "seconds": 1.5,
+   "fetched_at": "2026-12-15T06:33:41Z",
+   "rows": 19,
+   "bytes": 26881,
+   "seconds": 1.1,
    "source_urls": [
     "https://api.weather.gov/alerts/active?area=PA",
     "https://api.weather.gov/alerts/active?area=NJ",
@@ -22,10 +22,10 @@
   "forecast_hubs": {
    "status": "ok",
    "file": "data/live/forecast_hubs.json",
-   "fetched_at": "2026-12-14T00:48:55Z",
+   "fetched_at": "2026-12-15T06:33:41Z",
    "rows": 10,
-   "bytes": 11512,
-   "seconds": 0.3,
+   "bytes": 11516,
+   "seconds": 0.1,
    "source_urls": [
     "https://api.open-meteo.com/v1/forecast?latitude=40.0380%2C39.9625%2C40.2663%2C40.2015%2C40.3353%2C40.3757%2C39.9375%2C39.8309%2C39.9528%2C40.2601&longitude=-76.3057%2C-76.7277%2C-76.8861%2C-77.1891%2C-75.9279%2C-76.4626%2C-77.6613%2C-77.2310%2C-74.1967%2C-74.2738&daily=temperature_2m_max%2Ctemperature_2m_min%2Cprecipitation_sum%2Cprecipitation_probability_max%2Cwind_speed_10m_max%2Cwind_gusts_10m_max%2Cweather_code%2Csnowfall_sum&temperature_unit=fahrenheit&wind_speed_unit=mph&precipitation_unit=inch&timezone=America%2FNew_York&forecast_days=7&past_days=2"
    ],
@@ -34,17 +34,17 @@
   "usaspending_trades": {
    "status": "ok",
    "file": "data/live/usaspending_trades.json",
-   "fetched_at": "2026-12-14T00:48:58Z",
+   "fetched_at": "2026-12-15T06:33:44Z",
    "rows": 300,
    "bytes": 122039,
-   "seconds": 3.7,
+   "seconds": 2.3,
    "source_urls": [
     "https://api.usaspending.gov/api/v2/search/spending_by_award/"
    ],
    "title": "Federal contract awards to electrical (238210) and plumbing/HVAC (238220) contractors"
   },
   "echo_npdes_majors": {
-   "status": "ok",
+   "status": "error",
    "file": "data/live/echo_npdes_majors.json",
    "fetched_at": "2026-12-14T00:49:00Z",
    "rows": 175,
@@ -55,15 +55,18 @@
     "https://echodata.epa.gov/echo/cwa_rest_services.get_facilities?output=JSON&p_st=MA&p_sic=4952&p_maj=Y",
     "https://echodata.epa.gov/echo/cwa_rest_services.get_facilities?output=JSON&p_st=RI&p_sic=4952&p_maj=Y"
    ],
-   "title": "EPA ECHO: major municipal wastewater (SIC 4952) NPDES permittees, CT/MA/RI"
+   "title": "EPA ECHO: major municipal wastewater (SIC 4952) NPDES permittees, CT/MA/RI",
+   "error": "https://echodata.epa.gov/echo/cwa_rest_services.get_qid?output=JSON&qid=956&pageno=1&qcolumns=1%2C2%2C4%2C5%2C12%2C26%2C27%2C28%2C29%2C53%2C61%2C62%2C67%2C68%2C99%2C100%2C101%2C103%2C105%2C116%2C123%2C194: HTTP Error 429: Too Many Requests",
+   "attempted_at": "2026-12-15T06:34:01Z",
+   "last_ok_at": "2026-12-14T00:49:00Z"
   },
   "census_permits": {
    "status": "ok",
    "file": "data/live/census_permits.json",
-   "fetched_at": "2026-12-14T00:49:00Z",
+   "fetched_at": "2026-12-15T06:34:01Z",
    "rows": 157,
    "bytes": 25673,
-   "seconds": 0.3,
+   "seconds": 0.2,
    "source_urls": [
     "https://www2.census.gov/econ/bps/County/co2610c.txt"
    ],
@@ -72,10 +75,10 @@
   "fred_signals": {
    "status": "ok",
    "file": "data/live/fred_signals.json",
-   "fetched_at": "2026-12-14T00:49:55Z",
+   "fetched_at": "2026-12-15T06:34:50Z",
    "rows": 38,
-   "bytes": 29848,
-   "seconds": 54.5,
+   "bytes": 29849,
+   "seconds": 48.7,
    "source_urls": [
     "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US",
     "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
@@ -93,10 +96,10 @@
   "housing_counties": {
    "status": "ok",
    "file": "data/live/housing_counties.json",
-   "fetched_at": "2026-12-14T00:49:55Z",
+   "fetched_at": "2026-12-15T06:34:50Z",
    "rows": 38,
    "bytes": 12147,
-   "seconds": 0.7,
+   "seconds": 0.1,
    "source_urls": [
     "https://econdata.s3-us-west-2.amazonaws.com/Reports/Core/RDC_Inventory_Core_Metrics_County.csv",
     "https://www.realtor.com/research/data/"
@@ -106,10 +109,10 @@
   "nih_awards": {
    "status": "ok",
    "file": "data/live/nih_awards.json",
-   "fetched_at": "2026-12-14T00:51:16Z",
+   "fetched_at": "2026-12-15T06:37:14Z",
    "rows": 8,
    "bytes": 4058,
-   "seconds": 80.4,
+   "seconds": 144.0,
    "source_urls": [
     "https://api.reporter.nih.gov/v2/projects/search",
     "https://reporter.nih.gov/"
@@ -119,10 +122,10 @@
   "federal_buying": {
    "status": "ok",
    "file": "data/live/federal_buying.json",
-   "fetched_at": "2026-12-14T00:51:21Z",
+   "fetched_at": "2026-12-15T06:37:18Z",
    "rows": 3,
    "bytes": 3036,
-   "seconds": 5.4,
+   "seconds": 3.4,
    "source_urls": [
     "https://api.usaspending.gov/api/v2/search/spending_over_time/",
     "https://www.usaspending.gov/search"
@@ -132,25 +135,25 @@
   "policy_activity": {
    "status": "ok",
    "file": "data/live/policy_activity.json",
-   "fetched_at": "2026-12-14T00:51:25Z",
+   "fetched_at": "2026-12-15T06:37:23Z",
    "rows": 4,
    "bytes": 1919,
-   "seconds": 4.3,
+   "seconds": 5.9,
    "source_urls": [
-    "https://www.federalregister.gov/api/v1/documents/facets/type?conditions%5Bpublication_date%5D%5Bgte%5D=2026-01-01&conditions%5Bpublication_date%5D%5Blte%5D=2026-12-14",
-    "https://www.federalregister.gov/api/v1/documents/facets/type?conditions%5Bpublication_date%5D%5Bgte%5D=2026-01-01&conditions%5Bpublication_date%5D%5Blte%5D=2026-12-14&conditions%5Bagencies%5D%5B%5D=environmental-protection-agency",
-    "https://www.federalregister.gov/api/v1/documents/facets/type?conditions%5Bpublication_date%5D%5Bgte%5D=2026-01-01&conditions%5Bpublication_date%5D%5Blte%5D=2026-12-14&conditions%5Bagencies%5D%5B%5D=energy-department",
-    "https://www.federalregister.gov/api/v1/documents/facets/type?conditions%5Bpublication_date%5D%5Bgte%5D=2026-01-01&conditions%5Bpublication_date%5D%5Blte%5D=2026-12-14&conditions%5Bagencies%5D%5B%5D=health-and-human-services-department"
+    "https://www.federalregister.gov/api/v1/documents/facets/type?conditions%5Bpublication_date%5D%5Bgte%5D=2026-01-01&conditions%5Bpublication_date%5D%5Blte%5D=2026-12-15",
+    "https://www.federalregister.gov/api/v1/documents/facets/type?conditions%5Bpublication_date%5D%5Bgte%5D=2026-01-01&conditions%5Bpublication_date%5D%5Blte%5D=2026-12-15&conditions%5Bagencies%5D%5B%5D=environmental-protection-agency",
+    "https://www.federalregister.gov/api/v1/documents/facets/type?conditions%5Bpublication_date%5D%5Bgte%5D=2026-01-01&conditions%5Bpublication_date%5D%5Blte%5D=2026-12-15&conditions%5Bagencies%5D%5B%5D=energy-department",
+    "https://www.federalregister.gov/api/v1/documents/facets/type?conditions%5Bpublication_date%5D%5Bgte%5D=2026-01-01&conditions%5Bpublication_date%5D%5Blte%5D=2026-12-15&conditions%5Bagencies%5D%5B%5D=health-and-human-services-department"
    ],
    "title": "Federal Register rules and proposed rules, year to date vs last year"
   },
   "legal_signals": {
    "status": "ok",
    "file": "data/live/legal_signals.json",
-   "fetched_at": "2026-12-14T00:53:38Z",
+   "fetched_at": "2026-12-15T06:39:06Z",
    "rows": 106,
-   "bytes": 88709,
-   "seconds": 132.5,
+   "bytes": 88705,
+   "seconds": 102.7,
    "source_urls": [
     "https://www.courtlistener.com/feed/search/",
     "https://data.ct.gov/resource/xfev-8smz.json",
@@ -159,6 +162,6 @@
    "title": "Public legal records about watched companies (scripts/refresh_legal.py)"
   }
  },
- "generated_at": "2026-12-14T00:51:25Z",
+ "generated_at": "2026-12-15T06:37:23Z",
  "note": "Nightly snapshots of public live sources (scripts/refresh_live.py). A source with status error keeps its previous file."
 }
