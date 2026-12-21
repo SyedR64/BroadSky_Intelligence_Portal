@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T07:20:26Z",
+ "generated_at": "2026-12-21T19:36:17Z",
  "count": 33,
  "note": "Precomputed Claude deep-dives (scripts/generate_answers.py). Fetch data/answers/<slug>.json for the full answer.",
  "items": [
