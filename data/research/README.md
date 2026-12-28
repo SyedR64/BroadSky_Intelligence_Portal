@@ -616,12 +616,12 @@ meta keys: dataset, generated, window_requested, item_count, method, coverage, c
 extra top-level keys: format, cols, enums, rows
 columns: `id`, `addr`, `arms_length`, `beds`, `builder_flag`, `buyer`, `county`, `deed_ref`, `geo_precision`, `lat`, `lon`, `muni`, `parcel_id`, `price`, `retrieved`, `sale_date`, `sale_type_raw`, `seller`, `source`, `source_url`, `sqft`, `state`, `use_code_raw`, `use_type`, `year_built`, `zip`
 
-## sales/pp_sales_pa_b  (37,349 rows · 6.2 MB)
+## sales/pp_sales_pa_b  (37,400 rows · 6.2 MB)
 meta keys: dataset, generated, as_of, method, coverage, field_notes, caveats, failed_sources, item_count, refresh
 - **dataset**: "pp_sales_pa_b - Property transfers (deeds/sales) for Punctual Pros / BSP portfolio service-area counties in PA: Berks, Lebanon, Franklin, Adams, Perry, Chester, Montgomery"
-- **generated**: "2026-12-21"
+- **generated**: "2026-12-28"
 - **method**: ["All data pulled live from public county ArcGIS REST query endpoints with curl/python (browser UA), POST /query, outSR=4326, f=json, paginated with resultOffset + resultRecordCount (1000-2000) ordered by OID until exceededTransferLimit=false.", "Montgomery: GIS_BOA_LAND FeatureServer/0 (table) where SALE_DATE_1 >= DATE '2025-09-01'; centroids from Parcels/Montgomery_County_Parcels FeatureServer/1
-- **item_count**: 37349
+- **item_count**: 37400
 - **caveats**: ["Records are the LAST recorded sale per parcel as carried in each county's assessment/parcel layer, not a full deed-transfer ledger: each pull shows only the latest sale of a parcel; an earlier sale picked up by a previous pull is kept, so a parcel that sold again can have more than one row, and buyer = current owner of record.", "Seller (grantor) is only available for Franklin (PREVIOUS_OWNER_1)
 extra top-level keys: format, cols, enums, rows
 columns: `id`, `addr`, `arms_length`, `beds`, `builder_flag`, `buyer`, `county`, `geo_precision`, `lat`, `lon`, `muni`, `price`, `retrieved`, `sale_date`, `seller`, `source`, `source_url`, `sqft`, `state`, `use_code_raw`, `use_type`, `year_built`, `zip`

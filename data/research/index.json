@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "files": [
   {
    "name": "ai_agents_portfolio",
@@ -439,10 +439,10 @@
    "name": "pp_sales_pa_b",
    "folder": "sales",
    "title": "pp_sales_pa_b - Property transfers (deeds/sales) for Punctual Pros / BSP portfolio service-area counties in PA: Berks, Lebanon, Franklin, Adams, Perry, Chester, Montgomery",
-   "item_count": 37349,
-   "bytes": 6183777,
-   "generated": "2026-12-21",
-   "residential": 32048
+   "item_count": 37400,
+   "bytes": 6192726,
+   "generated": "2026-12-28",
+   "residential": 32082
   },
   {
    "name": "ts_sales_gloucester_nj",
@@ -458,9 +458,9 @@
   "research_files": 43,
   "research_items": 5054,
   "sales_files": 10,
-  "sales_rows": 189315,
-  "bytes": 46511991,
+  "sales_rows": 189366,
+  "bytes": 46520940,
   "data_from": "2026-09-24",
-  "data_to": "2026-12-21"
+  "data_to": "2026-12-28"
  }
 }
